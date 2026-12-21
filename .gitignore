@@ -1,0 +1,22 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyd
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.uv-cache/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Dados intermediários gerados durante o processamento (preserva o diretório).
+1.datas/2-processed/*
+!1.datas/2-processed/.gitkeep
